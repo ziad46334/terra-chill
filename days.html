@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Days – TERRA CHILL</title>
+<meta name="description" content="Values, video, photos and notes for each test day, Day 0 to Day 5.">
+<link rel="icon" href="images/logo_school.png">
+<script>
+/* Apply the saved theme and language before the page is drawn */
+(function(d){
+  var q=new URLSearchParams(location.search);
+  function g(k){ try{ return (location.protocol==="file:"&&q.get(k))||localStorage.getItem(k); }catch(e){ return q.get(k); } }
+  if(g("theme")==="dark") d.dataset.theme="dark";
+  if(g("lang")==="ar"){ d.lang="ar"; d.dir="rtl"; }
+})(document.documentElement);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700&family=Merriweather:wght@700;900&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="days">
+<!-- The navigation bar, header and footer are added by app.js, so they are the same on every page. -->
+<main>
+  <section class="card">
+    <div class="bar"><span class="num">03</span><h2 data-t="s3"></h2></div>
+    <div class="body">
+      <p class="status" id="status"></p>
+      <div class="days" id="dayBtns" role="group"></div>
+      <div class="pair" id="pair"></div>
+      <div class="docs">
+        <h3 id="docTitle"></h3>
+        <div class="media">
+          <div id="video"></div>
+          <div class="photos" id="photos"></div>
+        </div>
+        <div class="notes"><h3 data-t="notes"></h3><p id="notesText"></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<noscript>Please turn on JavaScript to see this page.</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

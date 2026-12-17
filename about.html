@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About – TERRA CHILL</title>
+<meta name="description" content="The TERRA CHILL prototype and control box.">
+<link rel="icon" href="images/logo_school.png">
+<script>
+/* Apply the saved theme and language before the page is drawn */
+(function(d){
+  var q=new URLSearchParams(location.search);
+  function g(k){ try{ return (location.protocol==="file:"&&q.get(k))||localStorage.getItem(k); }catch(e){ return q.get(k); } }
+  if(g("theme")==="dark") d.dataset.theme="dark";
+  if(g("lang")==="ar"){ d.lang="ar"; d.dir="rtl"; }
+})(document.documentElement);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700&family=Merriweather:wght@700;900&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+<!-- The navigation bar, header and footer are added by app.js, so they are the same on every page. -->
+<main>
+  <section class="card">
+    <div class="bar"><span class="num">01</span><h2 data-t="s1"></h2></div>
+    <div class="body about">
+      <div>
+        <p class="lead" data-t="intro"></p>
+        <div class="setups">
+          <div><h3><span class="dot"></span><span data-t="proto"></span></h3><ul data-list="protoList"></ul></div>
+          <div><h3><span class="dot c"></span><span data-t="control"></span></h3><p data-t="controlText"></p></div>
+        </div>
+      </div>
+      <figure class="protofig"><div class="slot photo" id="protoPhoto"></div><figcaption data-t="protoCaption"></figcaption></figure>
+    </div>
+  </section>
+</main>
+<noscript>Please turn on JavaScript to see this page.</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
